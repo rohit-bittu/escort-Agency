@@ -9,20 +9,20 @@ const slides = [
   {
     image:
       "https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1600&auto=format&fit=crop",
-    eyebrow: "Escort Agency",
-    title: "Experience\nTrue Elegance",
+    eyebrow: "Kolkata Escort Agency",
+    title: "Kolkata's Premier\nLuxury Companionship",
   },
   {
     image:
       "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1600&auto=format&fit=crop",
-    eyebrow: "Escort Agency",
-    title: "Sophisticated\nPrivate Companionship",
+    eyebrow: "5-Star Hotel Outcalls",
+    title: "Park Street & Salt Lake\nDiscreet Escort Services",
   },
   {
     image:
       "https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1600&auto=format&fit=crop",
-    eyebrow: "Escort Agency",
-    title: "Where Privacy\nMeets Excellence",
+    eyebrow: "24/7 Verified Booking",
+    title: "Unmatched Elegance\n& Total Privacy",
   },
 ];
 

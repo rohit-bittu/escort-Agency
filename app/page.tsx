@@ -24,7 +24,7 @@ export default function Home() {
           <h2 className="section-heading mb-8">
             Ready To Work
             <br />
-            With Modelo?
+            With Tryst?
           </h2>
         </Reveal>
         <Reveal delay={0.1}>

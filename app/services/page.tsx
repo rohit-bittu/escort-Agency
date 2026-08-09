@@ -5,7 +5,7 @@ import Services from "@/components/Services";
 import Reveal from "@/components/Reveal";
 
 export const metadata: Metadata = {
-  title: "Services | Modelo Agency",
+  title: "Services | Tryst Agency",
 };
 
 export default function ServicesPage() {

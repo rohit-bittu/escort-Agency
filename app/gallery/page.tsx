@@ -3,7 +3,7 @@ import PageHeader from "@/components/PageHeader";
 import Gallery from "@/components/Gallery";
 
 export const metadata: Metadata = {
-  title: "Gallery | Modelo Agency",
+  title: "Gallery | Tryst Agency",
 };
 
 export default function GalleryPage() {

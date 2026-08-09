@@ -65,16 +65,10 @@ export default function Portfolio() {
               >
                 <Image
                   src={item.image}
-                  alt={item.name}
+                  alt="Portfolio item"
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-110"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/0 to-ink/0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-5">
-                  <p className="text-xs uppercase tracking-widest2 text-sand mb-1">
-                    {item.category}
-                  </p>
-                  <p className="font-display text-xl">{item.name}</p>
-                </div>
               </motion.div>
             ))}
           </AnimatePresence>

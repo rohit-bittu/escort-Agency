@@ -3,7 +3,7 @@ import PageHeader from "@/components/PageHeader";
 import Contact from "@/components/Contact";
 
 export const metadata: Metadata = {
-  title: "Contact | Modelo Agency",
+  title: "Contact | Tryst Agency",
 };
 
 export default function ContactPage() {

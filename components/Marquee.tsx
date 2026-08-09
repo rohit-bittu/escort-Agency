@@ -1,10 +1,12 @@
 const words = [
-  "Luxury",
-  "Discreet",
-  "Elegant",
-  "Exclusive",
-  "Private",
-  "Premium",
+  "Kolkata Escorts",
+  "Park Street",
+  "Salt Lake",
+  "New Town",
+  "5-Star Outcalls",
+  "Discreet Companionship",
+  "Ballygunge",
+  "VIP Agency",
 ];
 
 export default function Marquee() {

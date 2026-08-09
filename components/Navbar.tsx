@@ -76,7 +76,7 @@ export default function SiteHeader() {
       >
         <div className="container-px flex items-center justify-between">
           <Link href="/" className="font-display text-2xl tracking-wide text-cream">
-            MODEL<span className="text-sand">O.</span>
+                  TRYS<span className="text-sand">T.</span>
           </Link>
 
           <nav className="hidden md:flex items-center gap-10">
@@ -124,7 +124,7 @@ export default function SiteHeader() {
             >
               <div className="container-px flex items-center justify-between py-7">
                 <span className="font-display text-2xl text-cream">
-                  MODEL<span className="text-sand">O.</span>
+                        TRYS<span className="text-sand">T.</span>
                 </span>
                 <button onClick={() => setMenuOpen(false)} aria-label="Close menu">
                   <X size={26} className="text-cream" />

@@ -34,18 +34,7 @@ export const portfolioCategories: PortfolioCategory[] = [
   "Beauty",
 ];
 
-const pool = [
-  "/images/model.png",
-  "/images/model2.jpeg",
-  "/images/model3.jpeg",
-  "/images/model4.jpeg",
-  "/images/model5.jpeg",
-  "/images/model6.jpeg",
-  "/images/model7.jpeg",
-  "/images/model8.jpeg",
-  "/images/model9.jpeg",
-  "/images/model10.jpeg",
-];
+const pool = Array.from({ length: 53 }, (_, i) => `/images/Escort/model${i + 1}.jpeg`);
 
 const names = [
   "Amelia Ross", "Noah Bennett", "Isla Moreau", "Leo Whitfield",
@@ -55,68 +44,76 @@ const names = [
   "Freya Holt", "Gabriel Costa", "Talia Novak", "Adrian Voss",
   "Rosalind Blake", "Kenji Watanabe", "Mira Solberg", "Diego Ramos",
   "Charlotte Wren", "Felix Bergman", "Anais Dupree", "Samuel Okoro",
+  "Valerie Vance", "Soren Meyer", "Eliza Thorne", "Dante Rossi",
+  "Sienna Miller", "Lucian Vance", "Giselle Blanc", "Julian Sterling",
+  "Aurelia Vane", "Cassian Drake", "Seraphina Cross", "Dominic Cole",
+  "Celeste Beauchamp", "Matteo Bellini", "Vivienne Westwood", "Roman Kane",
+  "Isabella Rios", "Sebastian Cross", "Clara Oswald", "Tristan Wilde",
+  "Genevieve Lebrun", "Elias Thorne", "Odette Swann", "Xander Ford",
+  "Gwen Pendelton",
 ];
 
 const cats: PortfolioCategory[] = ["Editorial", "Runway", "Commercial", "Beauty"];
 
-export const portfolioItems: PortfolioItem[] = names.map((name, i) => ({
+export const portfolioItems: PortfolioItem[] = pool.map((imagePath, i) => ({
   id: i + 1,
-  name,
+  name: names[i % names.length],
   category: cats[i % cats.length],
-  image: `${pool[i % pool.length]}?q=80&w=1200&auto=format&fit=crop&sig=${i}`,
+  image: imagePath,
 }));
 
 export const services = [
   {
     number: "01",
-    title: "Private Bookings",
+    title: "5-Star Hotel Outcalls",
     description:
-      "Discreet booking services with personalized arrangements and complete confidentiality.",
+      "Discreet outcall companion services to leading 5-star hotels and luxury suites across Kolkata including Park Street, Salt Lake, New Town, and Airport area.",
   },
   {
     number: "02",
-    title: "Elite Companions",
+    title: "VIP Companion Booking",
     description:
-      "Professionally presented companions selected for elegance, confidence, and exceptional social etiquette.",
+      "Top-rated independent companions, air hostesses, and models selected for elegance, intelligence, and charming social etiquette.",
   },
   {
     number: "03",
-    title: "Luxury Experience",
+    title: "Dinner & Event Escorts",
     description:
-      "Tailored experiences designed around your preferences, ensuring comfort, privacy, and premium service.",
+      "Sophisticated companions for high-end business dinners, corporate galas, private parties, and luxury weekend staycations.",
   },
   {
     number: "04",
-    title: "24/7 Concierge",
+    title: "24/7 Discreet Concierge",
     description:
-      "Our dedicated support team is available around the clock to assist with inquiries and reservations.",
+      "Our dedicated WhatsApp and phone support team is available 24/7 for fast, private, and hassle-free reservations.",
   },
 ];
+
 export const stats = [
-  { value: 18, suffix: "+", label: "Years of Experience" },
-  { value: 240, suffix: "+", label: "Models Represented" },
-  { value: 60, suffix: "+", label: "Global Brand Partners" },
-  { value: 1200, suffix: "+", label: "Campaigns Delivered" },
+  { value: 100, suffix: "%", label: "Confidential & Private" },
+  { value: 50, suffix: "+", label: "Verified Models" },
+  { value: 5, suffix: "★", label: "Hotel Outcall Service" },
+  { value: 24, suffix: "/7", label: "Instant WhatsApp Booking" },
 ];
 
 export const testimonials = [
   {
     quote:
-      "Modelo placed our campaign faces in record time without ever compromising on quality. Their eye for casting is unmatched.",
-    name: "Claire Dubois",
-    role: "Creative Director, Maison Noir",
+      "Tryst provided exceptional outcall service to my hotel in Park Street. Discretion was top priority and the companion was stunning and educated.",
+    name: "Rajesh V.",
+    role: "Corporate Executive, Mumbai",
   },
   {
     quote:
-      "Professional, fast and genuinely invested in getting the right look for our brand. The team feels like an extension of ours.",
-    name: "Daniel Reyes",
-    role: "Marketing Lead, Verve Studio",
+      "The booking process over WhatsApp was fast, private, and smooth. Easily the most reliable luxury escort agency in Kolkata.",
+    name: "Vikram S.",
+    role: "Business Traveler, Delhi",
   },
   {
     quote:
-      "From first casting call to final delivery, Modelo made the entire production effortless. We keep coming back season after season.",
-    name: "Hana Kobayashi",
-    role: "Producer, Atlas Editorial",
+      "Charming companion for a corporate dinner in Salt Lake Sector V. Highly professional and effortless service.",
+    name: "Amitabh K.",
+    role: "Tech Entrepreneur, Bangalore",
   },
 ];
 

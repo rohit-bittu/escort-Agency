@@ -1,8 +1,6 @@
-<<<<<<< HEAD
-# Modelo — Modeling Agency (Next.js, Multi-Page)
+# Tryst — Luxury Escort & Modeling Agency
 
-A multi-page modeling agency website inspired by the Colorlib "Modelo" template,
-built with **Next.js 14 (App Router)**, **Tailwind CSS**, and **Framer Motion**.
+A multi-page agency website built with Next.js App Router, Tailwind CSS, and Framer Motion.
 All copy, layout code, and imagery sourcing are original.
 
 ## Pages

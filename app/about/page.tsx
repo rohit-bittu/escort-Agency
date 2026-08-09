@@ -6,14 +6,14 @@ import Stats from "@/components/Stats";
 import Testimonials from "@/components/Testimonials";
 
 export const metadata: Metadata = {
-  title: "About | Modelo Agency",
+  title: "About | Tryst Agency",
 };
 
 const timeline = [
-  { year: "2008", text: "Modelo founded in Paris with a roster of 12 models." },
-  { year: "2013", text: "Opened our first international office and signed our first global campaign." },
-  { year: "2019", text: "Launched our digital-first casting platform for faster bookings." },
-  { year: "2026", text: "Representing 240+ models across editorial, runway, commercial and beauty." },
+  { text: "Tryst founded in Paris with a roster of 12 models." },
+  { text: "Opened our first international office and signed our first global campaign." },
+  { text: "Launched our digital-first casting platform for faster bookings." },
+  { text: "Representing 240+ models across editorial, runway, commercial and beauty." },
 ];
 
 export default function AboutPage() {
@@ -53,7 +53,7 @@ export default function AboutPage() {
             </Reveal>
             <Reveal delay={0.2}>
               <p className="text-cream/70 leading-relaxed mb-6 max-w-lg">
-                Modelo represents a curated roster of runway, editorial and
+                Tryst represents a curated roster of runway, editorial and
                 commercial talent. We pair sharp scouting instincts with
                 hands-on career development, connecting our models with the
                 brands and photographers who define contemporary fashion.
@@ -81,9 +81,8 @@ export default function AboutPage() {
 
         <div className="grid md:grid-cols-4 gap-8">
           {timeline.map((t, i) => (
-            <Reveal key={t.year} delay={i * 0.1}>
+            <Reveal key={i} delay={i * 0.1}>
               <div className="border-t border-cream/15 pt-6">
-                <p className="font-display text-3xl text-sand mb-3">{t.year}</p>
                 <p className="text-cream/70 leading-relaxed">{t.text}</p>
               </div>
             </Reveal>

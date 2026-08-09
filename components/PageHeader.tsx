@@ -10,7 +10,7 @@ export default function PageHeader({
   crumb: string;
 }) {
   return (
-    <section className="relative pt-40 pb-20 md:pt-48 md:pb-28 container-px overflow-hidden">
+    <section className="relative pt-40 pb-15 md:pt-40 md:pb-20 container-px overflow-hidden">
       <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,_rgba(201,168,118,0.12),_transparent_60%)]" />
       <Reveal>
         <p className="eyebrow mb-4">{eyebrow}</p>

@@ -3,7 +3,7 @@ import PageHeader from "@/components/PageHeader";
 import Journal from "@/components/Journal";
 
 export const metadata: Metadata = {
-  title: "Journal | Modelo Agency",
+  title: "Journal | Tryst Agency",
 };
 
 export default function JournalPage() {

@@ -14,16 +14,15 @@ export default function Contact() {
         <div>
           <Reveal>
             <p className="text-cream/70 leading-relaxed mb-10 max-w-md">
-              Whether you&rsquo;re a brand looking to book talent or a model
-              hoping to join our roster, we&rsquo;d love to hear from you.
+              Available 24/7 for private booking inquiries, 5-star hotel outcalls, and VIP companion arrangements in Kolkata.
             </p>
           </Reveal>
 
           <div className="space-y-6">
             {[
-              { icon: MapPin, text: "24 Rue de la Mode, Paris, France" },
-              { icon: Phone, text: "+33 1 42 96 12 34" },
-              { icon: Mail, text: "hello@modelo-agency.com" },
+              { icon: MapPin, text: "Park Street & Salt Lake, Kolkata, WB, India" },
+              { icon: Phone, text: "+91 98300 00000 (WhatsApp Available)" },
+              { icon: Mail, text: "hello@tryst-agency.com" },
             ].map((row, i) => (
               <Reveal key={row.text} delay={0.3 + i * 0.1}>
                 <div className="flex items-center gap-4 text-cream/80">

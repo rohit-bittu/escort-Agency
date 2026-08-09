@@ -38,18 +38,16 @@ export default function About() {
 
           <Reveal delay={0.2}>
             <p className="text-cream/70 leading-relaxed mb-6 max-w-lg">
-              We offer a premium companion booking service for adults seeking refined
-              social company for dinners, events, travel, and exclusive occasions. Our
-              focus is on professionalism, discretion, privacy, and personalized client
-              experiences.
+              Tryst is Kolkata's most trusted luxury escort agency, offering high-class
+              female companions for elite gentlemen, corporate travelers, and VIP guests
+              across Park Street, Salt Lake, New Town, Ballygunge, and top 5-star hotels.
             </p>
           </Reveal>
 
           <Reveal delay={0.3}>
             <p className="text-cream/70 leading-relaxed mb-10 max-w-lg">
-              Every booking is handled with complete confidentiality, ensuring a seamless
-              experience from inquiry to reservation. Our commitment is to exceptional
-              service, respect, and client satisfaction.
+              Every booking is handled with 100% confidentiality and prompt 5-star hotel outcall
+              service, ensuring a smooth, sophisticated, and comfortable companion experience.
             </p>
           </Reveal>
 

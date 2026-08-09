@@ -1,53 +1,63 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect, useRef, useCallback } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence, LayoutGroup } from "framer-motion";
-import { X, ChevronLeft, ChevronRight } from "lucide-react";
-import { portfolioCategories, portfolioItems, PortfolioItem } from "@/lib/data";
+import { X, ChevronLeft, ChevronRight, Loader2 } from "lucide-react";
+import { portfolioItems, PortfolioItem } from "@/lib/data";
 
-type Filter = "All" | (typeof portfolioCategories)[number];
+const BATCH_SIZE = 12;
 
 export default function Gallery() {
-  const [filter, setFilter] = useState<Filter>("All");
+  const [visibleCount, setVisibleCount] = useState<number>(BATCH_SIZE);
   const [active, setActive] = useState<PortfolioItem | null>(null);
+  const [isLoadingMore, setIsLoadingMore] = useState<boolean>(false);
+  const loaderRef = useRef<HTMLDivElement | null>(null);
 
-  const items =
-    filter === "All"
-      ? portfolioItems
-      : portfolioItems.filter((p) => p.category === filter);
+  const visibleItems = portfolioItems.slice(0, visibleCount);
+  const hasMore = visibleCount < portfolioItems.length;
+
+  const loadMore = useCallback(() => {
+    if (isLoadingMore || !hasMore) return;
+    setIsLoadingMore(true);
+    setTimeout(() => {
+      setVisibleCount((prev) => Math.min(prev + BATCH_SIZE, portfolioItems.length));
+      setIsLoadingMore(false);
+    }, 300);
+  }, [isLoadingMore, hasMore]);
+
+  useEffect(() => {
+    const target = loaderRef.current;
+    if (!target || !hasMore) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0].isIntersecting) {
+          loadMore();
+        }
+      },
+      { threshold: 0.1, rootMargin: "200px" }
+    );
+
+    observer.observe(target);
+    return () => observer.disconnect();
+  }, [hasMore, loadMore]);
 
   const openAt = (item: PortfolioItem) => setActive(item);
 
   const step = (dir: 1 | -1) => {
     if (!active) return;
-    const idx = items.findIndex((i) => i.id === active.id);
-    const next = items[(idx + dir + items.length) % items.length];
+    const idx = portfolioItems.findIndex((i) => i.id === active.id);
+    const next = portfolioItems[(idx + dir + portfolioItems.length) % portfolioItems.length];
     setActive(next);
   };
 
   return (
     <section className="container-px pb-28 md:pb-36">
-      <div className="flex flex-wrap gap-3 mb-12">
-        {(["All", ...portfolioCategories] as Filter[]).map((cat) => (
-          <button
-            key={cat}
-            onClick={() => setFilter(cat)}
-            className={`px-5 py-2 text-xs uppercase tracking-widest2 border transition-colors duration-300 ${
-              filter === cat
-                ? "bg-sand text-ink border-sand"
-                : "border-cream/25 text-cream/70 hover:border-sand hover:text-sand"
-            }`}
-          >
-            {cat}
-          </button>
-        ))}
-      </div>
-
       <LayoutGroup>
         <motion.div layout className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
           <AnimatePresence mode="popLayout">
-            {items.map((item) => (
+            {visibleItems.map((item) => (
               <motion.button
                 layout
                 key={item.id}
@@ -60,23 +70,32 @@ export default function Gallery() {
               >
                 <Image
                   src={item.image}
-                  alt={item.name}
+                  alt="Gallery image"
                   fill
                   sizes="(max-width: 768px) 50vw, 25vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-110"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/0 to-ink/0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-5">
-                  <p className="text-xs uppercase tracking-widest2 text-sand mb-1">
-                    {item.category}
-                  </p>
-                  <p className="font-display text-xl">{item.name}</p>
-                </div>
               </motion.button>
             ))}
           </AnimatePresence>
         </motion.div>
       </LayoutGroup>
 
+      {/* Infinite Scroll Trigger & Loading Indicator */}
+      <div ref={loaderRef} className="py-12 flex justify-center items-center text-cream/60">
+        {hasMore ? (
+          <div className="flex items-center gap-3 text-xs uppercase tracking-widest2 text-sand">
+            <Loader2 className="animate-spin text-sand" size={18} />
+            <span>Loading more models...</span>
+          </div>
+        ) : (
+          <p className="text-xs uppercase tracking-widest2 text-sand/60">
+            Showing all {portfolioItems.length} models
+          </p>
+        )}
+      </div>
+
+      {/* Lightbox Modal */}
       <AnimatePresence>
         {active && (
           <motion.div
@@ -116,17 +135,11 @@ export default function Gallery() {
             >
               <Image
                 src={active.image}
-                alt={active.name}
+                alt="Gallery preview"
                 fill
                 sizes="90vw"
                 className="object-cover"
               />
-              <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-ink/90 to-transparent p-6">
-                <p className="text-xs uppercase tracking-widest2 text-sand mb-1">
-                  {active.category}
-                </p>
-                <p className="font-display text-2xl">{active.name}</p>
-              </div>
             </motion.div>
 
             <button
