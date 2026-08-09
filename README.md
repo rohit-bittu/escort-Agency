@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Modelo — Modeling Agency (Next.js, Multi-Page)
 
 A multi-page modeling agency website inspired by the Colorlib "Modelo" template,
@@ -57,3 +58,6 @@ lib/data.ts              – all editable site content (nav, gallery items, serv
 
 To edit copy, images, stats, services, testimonials, or add more gallery
 entries, edit `lib/data.ts` — nothing else needs to change.
+=======
+# escort-Agency
+>>>>>>> 35036247b4990c82ba3fcebbe976086a5f61f2cd
