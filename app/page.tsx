@@ -22,7 +22,7 @@ export default function Home() {
       <section className="container-px pb-28 md:pb-36 text-center">
         <Reveal>
           <h2 className="section-heading mb-8">
-            Ready To Work
+            Ready To Get Started
             <br />
             With Tryst?
           </h2>

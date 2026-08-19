@@ -20,8 +20,8 @@ export default function Contact() {
 
           <div className="space-y-6">
             {[
-              { icon: MapPin, text: "Park Street & Salt Lake, Kolkata, WB, India" },
-              { icon: Phone, text: "+91 98300 00000 (WhatsApp Available)" },
+              { icon: MapPin, text: "000 Park street kolkata, WB, India" },
+              { icon: Phone, text: "9830000000 (WhatsApp Available)" },
               { icon: Mail, text: "hello@tryst-agency.com" },
             ].map((row, i) => (
               <Reveal key={row.text} delay={0.3 + i * 0.1}>
