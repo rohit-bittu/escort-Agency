@@ -1,4 +1,4 @@
-// File: C:\Users\rohit\Downloads\dipankar\New folder\app\layout.tsx
+// File: E:\dipankar\New folder\app\layout.tsx
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

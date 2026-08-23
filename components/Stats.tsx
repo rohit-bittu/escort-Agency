@@ -4,7 +4,7 @@ import { stats } from "@/lib/data";
 
 export default function Stats() {
   return (
-    <section className="relative py-28 md:py-32 bg-[url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1600&auto=format&fit=crop')] bg-cover bg-center bg-fixed">
+    <section className="relative py-28 md:py-32 bg-[url('https://c4.wallpaperflare.com/wallpaper/821/503/731/bikini-4k-hd-wallpaper-preview.jpg')] bg-cover bg-center bg-fixed">
       <div className="absolute inset-0 bg-ink/85" />
       <div className="relative container-px grid grid-cols-2 md:grid-cols-4 gap-10 text-center">
         {stats.map((s, i) => (

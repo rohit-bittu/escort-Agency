@@ -1306,6 +1306,9 @@ video {
 .bg-gradient-to-t {
   background-image: linear-gradient(to top, var(--tw-gradient-stops));
 }
+.bg-\[url\(\'https\:\/\/c4\.wallpaperflare\.com\/wallpaper\/821\/503\/731\/bikini-4k-hd-wallpaper-preview\.jpg\'\)\] {
+  background-image: url('https://c4.wallpaperflare.com/wallpaper/821/503/731/bikini-4k-hd-wallpaper-preview.jpg');
+}
 .from-ink {
   --tw-gradient-from: #0a0a0a var(--tw-gradient-from-position);
   --tw-gradient-to: rgb(10 10 10 / 0) var(--tw-gradient-to-position);
